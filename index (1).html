@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DabbaExpress | Ghar Jaisa Khana, Ab Seedha Aapke Darwaze Par</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo"><i>🍱</i><span>Dabba<b>Express</b></span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#how">How It Works</a>
+      <a href="#reviews">Customer Reviews</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn btn-fill" data-order>Order Now</button>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="urdu">گھر جیسا کھانا، اب سیدھا آپکے دروازے پر!</h1>
+      <p class="sub">صحت بخش، تازہ، اور مزیدار ڈیلی ٹفن سروس۔</p>
+      <p class="en">Ghar jaisa khana, ab seedha aapke darwaze par.</p>
+      <div class="btns">
+        <a href="#menu" class="btn btn-fill">Explore Menu</a>
+        <button class="btn btn-line" data-order data-plan="trial">Book Free Trial</button>
+      </div>
+    </div>
+    <!-- Food visual: swap this block for a real <img src="food.jpg"> when you have a photo -->
+    <div class="hero-img">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="blob" clipPathUnits="objectBoundingBox"><path d="M0.02,0.42 C0.01,0.18 0.12,0.06 0.30,0.03 C0.48,0.0 0.70,0.02 0.84,0.0 C0.93,0.0 0.98,0.2 0.99,0.42 C1.0,0.68 0.95,0.88 0.80,0.95 C0.62,1.03 0.38,1.02 0.22,0.92 C0.08,0.84 0.03,0.64 0.02,0.42 Z"/></clipPath></svg>
+      <img src="images/food.jpg" alt="Homemade tiffin">
+      <div class="badge"><span><b>Rs. 199/Meal</b>Free Delivery</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Why Choose Us?</h2>
+    <div class="why">
+      <div><em>👩‍🍳</em>100% Homemade &amp; Hygienic</div>
+      <div><em>🗓️</em>Daily Changing Menu</div>
+      <div><em>🛵</em>Fast &amp; Timely Delivery</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WEEKLY MENU (dynamic) ===== -->
+<section id="menu" style="padding-top:20px">
+  <div class="wrap">
+    <div class="menu">
+      <h2>Weekly Menu Showcase</h2>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="meals" id="meals" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Choose Your Plan</h3><p>Select weekly or monthly</p></div>
+      <div class="step"><div class="n">2</div><h3>Customize Your Meal</h3><p>Pick your dishes</p></div>
+      <div class="step"><div class="n">3</div><h3>Get it Delivered</h3><p>Enjoy fresh food</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="reviews">
+  <div class="wrap">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+      <div class="review"><div class="who"><span>S</span>Sana Raza</div><div class="stars">★★★★★</div><p>Bilkul ammi ke haath jaisa khana. Roz time par aata hai aur taza hota hai.</p></div>
+      <div class="review"><div class="who"><span>A</span>Ahmed Malik</div><div class="stars">★★★★★</div><p>Office ke liye best option. Menu roz badalta hai, bore nahi hota.</p></div>
+      <div class="review"><div class="who"><span>H</span>Hira Tariq</div><div class="stars">★★★★☆</div><p>Hostel mein rehte hue ghar ka maza. Price bhi student friendly hai.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap foot">
+    <div><strong>DabbaExpress</strong><br>© 2026 DabbaExpress. All rights reserved.</div>
+    <div><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Twitter">Twitter</a></div>
+    <div>Contact Information<br>+92 300 1234567<br>hello@dabbaexpress.pk</div>
+  </div>
+</footer>
+
+<!-- ===== ORDER MODAL ===== -->
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <form id="form" novalidate>
+      <h3 id="mt">Place your order</h3>
+      <p style="color:var(--muted);font-size:.9rem">Fill in your details and we will call to confirm.</p>
+      <div class="field"><label for="name">Full name</label><input id="name" autocomplete="name"><div class="err"></div></div>
+      <div class="field"><label for="phone">Phone number</label><input id="phone" inputmode="tel" placeholder="03XX-XXXXXXX" autocomplete="tel"><div class="err"></div></div>
+      <div class="field"><label for="email">Email (optional)</label><input id="email" type="email"><div class="err"></div></div>
+      <div class="field"><label for="plan">Plan</label>
+        <select id="plan"><option value="">Select a plan</option><option value="trial">Free trial (1 meal)</option><option value="weekly">Weekly plan</option><option value="monthly">Monthly plan</option></select><div class="err"></div></div>
+      <div class="field"><label for="address">Delivery address</label><textarea id="address" rows="2"></textarea><div class="err"></div></div>
+      <button type="submit" class="btn btn-fill">Place order</button>
+    </form>
+    <div class="ok" id="ok"><div class="tick">✅</div><h3>Order received!</h3><p id="okmsg" style="color:var(--muted)"></p><button class="btn btn-line" id="done">Close</button></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
